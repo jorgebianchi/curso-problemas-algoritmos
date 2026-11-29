@@ -256,7 +256,7 @@ ${s.tareas.map((t, i) => {
   const id = tid(n, i), done = !!S.tareas[id];
   return `<li class="task ${t.t}${done ? " done" : ""}">
     <input type="checkbox" id="${id}" data-task="${id}" ${done ? "checked" : ""}>
-    <label for="${id}"><span class="kind">${TIPOS[t.t] || t.t}</span><span class="tx">${esc(t.x)}</span></label>
+    <label for="${id}"><span class="kind">${TIPOS[t.t] || t.t}</span><span class="tx">${t.g ? esc(t.x).replace(esc(t.g[0]), `<button type="button" class="term" data-term="${t.g[1]}">${esc(t.g[0])}</button>`) : esc(t.x)}</span></label>
     <span class="task-links">${t.u ? `<a href="${t.u}" target="_blank" rel="noopener">abrir${ARR}</a>` : ""}</span>
   </li>`;
 }).join("")}

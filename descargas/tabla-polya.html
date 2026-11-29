@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Tabla de Pólya — Resolución de problemas y algoritmos</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bitter:ital,wght@0,300;0,400;0,500;1,300&display=swap">
+<style>
+  @page { size: A4; margin: 14mm 15mm 13mm; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 9.4pt/1.42 "Bitter", Georgia, serif; color: #24211f; font-weight: 400; }
+  .page { height: 269mm; display: flex; flex-direction: column; }
+  .eyebrow { font-size: 7pt; letter-spacing: .18em; text-transform: uppercase; font-weight: 500; color: #ff5a00; }
+  header { border-bottom: 1px solid #24211f; padding-bottom: 3mm; margin-bottom: 3mm; }
+  h1 { font-weight: 300; font-size: 24pt; letter-spacing: -.02em; line-height: 1; margin: 1.5mm 0 0; }
+  h1 em { color: #ff5a00; font-weight: 300; }
+  .phase { display: grid; grid-template-columns: 52mm 1fr; gap: 6mm; border-top: 1px solid rgba(36,33,31,.16); padding: 3.2mm 0 2.4mm; }
+  .phase:first-of-type { border-top: 0; }
+  .side .num { font-size: 20pt; font-weight: 300; color: #ff5a00; line-height: 1; }
+  .side h2 { font-weight: 400; font-size: 13pt; margin: 1mm 0 1.2mm; letter-spacing: -.01em; line-height: 1.15; }
+  .side h3 { font-weight: 500; font-size: 7pt; letter-spacing: .12em; text-transform: uppercase; color: #625e58; margin: 0; }
+  .side p { font-size: 8.4pt; color: #45413b; margin: 1.2mm 0 0; }
+  ul { margin: 0; padding-left: 4mm; }
+  li { margin: 0 0 1.5mm; }
+  li::marker { color: #ff5a00; }
+  footer { margin-top: auto; display: flex; justify-content: space-between; font-size: 6.8pt; color: #8c867d; border-top: 1px solid rgba(36,33,31,.16); padding-top: 2mm; }
+</style>
+</head>
+<body>
+<section class="page">
+  <header>
+    <div class="eyebrow">Resolución de problemas y algoritmos · Tenela a mano todo el curso</div>
+    <h1>Para resolver un problema <em>se necesita:</em></h1>
+  </header>
+
+  <div class="phase">
+    <div class="side"><div class="num">I</div><h2>Comprender el problema</h2></div>
+    <ul>
+      <li>¿Cuál es la incógnita? ¿Cuáles son los datos?</li>
+      <li>¿Cuál es la condición? ¿Es la condición suficiente para determinar la incógnita? ¿Es insuficiente? ¿Redundante? ¿Contradictoria?</li>
+    </ul>
+  </div>
+
+  <div class="phase">
+    <div class="side">
+      <div class="num">II</div><h2>Concebir un plan</h2>
+      <p>Determinar la relación entre los datos y la incógnita.</p>
+      <p>De no encontrarse una relación inmediata, puede considerar problemas auxiliares.</p>
+      <p>Obtener finalmente un <strong>plan</strong> de solución.</p>
+    </div>
+    <ul>
+      <li>¿Se ha encontrado con un problema semejante? ¿O ha visto el mismo problema planteado en forma ligeramente diferente?</li>
+      <li>¿Conoce un problema relacionado con éste? ¿Conoce algún teorema que le pueda ser útil? Mire atentamente la incógnita y trate de recordar un problema que le sea familiar y que tenga la misma incógnita o una incógnita similar.</li>
+      <li>He aquí un problema relacionado al suyo y que se ha resuelto ya. ¿Podría usted utilizarlo? ¿Podría utilizar su resultado? ¿Podría emplear su método? ¿Le haría a usted falta introducir algún elemento auxiliar a fin de poder utilizarlo?</li>
+      <li>¿Podría enunciar el problema en otra forma? ¿Podría plantearlo en forma diferente nuevamente? Refiérase a las definiciones.</li>
+      <li>Si no puede resolver el problema propuesto, trate de resolver primero algún problema similar. ¿Podría imaginarse un problema análogo un tanto más accesible? ¿Un problema más general? ¿Un problema más particular? ¿Un problema análogo? ¿Puede resolver una parte del problema? Considere sólo una parte de la condición; descarte la otra parte; ¿en qué medida la incógnita queda ahora determinada? ¿En qué forma puede variar? ¿Puede usted deducir algún elemento útil de los datos? ¿Puede pensar en algunos otros datos apropiados para determinar la incógnita? ¿Puede cambiar la incógnita? ¿Puede cambiar la incógnita o los datos, o ambos si es necesario, de tal forma que la nueva incógnita y los nuevos datos estén más cercanos entre sí?</li>
+      <li>¿Ha empleado todos los datos? ¿Ha empleado toda la condición? ¿Ha considerado usted todas las nociones esenciales concernientes al problema?</li>
+    </ul>
+  </div>
+
+  <div class="phase">
+    <div class="side"><div class="num">III</div><h2>Ejecución del plan</h2></div>
+    <ul>
+      <li>Al ejecutar su plan de la solución, compruebe cada uno de los pasos.</li>
+      <li>¿Puede usted ver claramente que el paso es correcto? ¿Puede usted demostrarlo?</li>
+    </ul>
+  </div>
+
+  <div class="phase">
+    <div class="side"><div class="num">IV</div><h2>Examinar la solución obtenida</h2><h3>Visión retrospectiva</h3></div>
+    <ul>
+      <li>¿Puede usted verificar el resultado? ¿Puede verificar el razonamiento?</li>
+      <li>¿Puede obtener el resultado en forma diferente? ¿Puede verlo de golpe? ¿Puede usted emplear el resultado o el método en algún otro problema?</li>
+    </ul>
+  </div>
+
+  <footer><span>G. Pólya, «Cómo plantear y resolver problemas», pp. 17–20 (antes de la Introducción)</span><span>jorgebianchi.github.io/curso-problemas-algoritmos</span></footer>
+</section>
+</body>
+</html>

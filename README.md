@@ -46,6 +46,8 @@ google-chrome --headless=new --no-pdf-header-footer --virtual-time-budget=5000 \
   --print-to-pdf=descargas/ficha-polya.pdf "file://$PWD/descargas/ficha-polya.html"
 ```
 
+[`descargas/tabla-polya.pdf`](descargas/tabla-polya.pdf): la tabla «Para resolver un problema se necesita» del libro de Pólya (pp. 17–20), transcripta en una página A4. Se abre desde la tarea de la semana 1 (popup del glosario). La fuente es `descargas/tabla-polya.html` y se regenera con el mismo comando de arriba.
+
 ## Banco de soluciones (protegido)
 
 `#/soluciones` reúne las resoluciones de ejercicios, problemas, parcial, proyecto y final (explicación, código Python comentado y complejidad), organizadas por materia y semana. Cada materia se puede guardar como PDF desde el navegador. La contraseña se solicita por correo desde la misma pantalla de acceso.

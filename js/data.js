@@ -247,7 +247,7 @@ const SEMANAS = [
 <p><strong>Comprender:</strong> incógnita = cantidad de pares distintos. <strong>Plan:</strong> casos chicos: 2 personas → 1, 3 → 3, 4 → 6. Patrón: al agregar la persona n saluda a las n−1 anteriores, así que el total es 1+2+…+(n−1). <strong>Ejecutar:</strong> 1+…+9 = 45. <strong>Examinar:</strong> otra vía: cada una de las 10 personas da 9 apretones, y cada apretón se contó 2 veces: 10·9/2 = 45 ✓. Generaliza a n(n−1)/2.</p>`,
     lecturas: [
       { b: "polya", c: "Prefacios y Parte I «En el salón de clases» (secciones 1–20)" },
-      { b: "polya", c: "Parte II «Cómo resolver un problema» (el diálogo con la lista de preguntas)" },
+      { b: "polya", c: "Parte II «Cómo resolver un problema: un diálogo» (pp. 51–53)" },
       { b: "joyanes", c: "Cap. 2, apartados sobre fases de resolución de problemas (análisis, diseño, verificación)" }
     ],
     recursos: [
@@ -256,7 +256,7 @@ const SEMANAS = [
     ],
     tareas: [
       { t: "leer", x: "Pólya, Parte I completa. Hacé un resumen de una página con la lista de preguntas de cada fase." },
-      { t: "leer", x: "Pólya, Parte II. Imprimí o copiá la tabla «Cómo plantear y resolver problemas» y tenela a mano todo el curso." },
+      { t: "leer", x: "Pólya, Parte II (el diálogo, pp. 51–53). Además, imprimí o copiá la tabla «Para resolver un problema se necesita…» (pp. 17–20, antes de la Introducción) y tenela a mano todo el curso.", g: ["la tabla «Para resolver un problema se necesita…»", "tabla-polya"] },
       { t: "ver", x: "Ver un video introductorio sobre el método de Pólya y anotar una idea que no estaba en tu resumen.", u: yt("método de Polya resolución de problemas") },
       { t: "practicar", x: "Resolver a mano 5 problemas de la Parte IV de Pólya («Problemas, sugerencias, soluciones») con ficha de 4 fases. Recién después mirá la sugerencia." },
       { t: "practicar", x: "Problema de la torre de Hanói con 1, 2, 3 y 4 discos (con monedas). ¿Cuántos movimientos mínimos? Conjeturá la fórmula." },
@@ -1182,5 +1182,36 @@ for _ in range(1000):
         print("¡Difieren!", v, x)
         break</code></pre>
 <p>El backtracking (semana 12) es una fuerza bruta organizada: recorre todas las opciones, pero puede cortar ramas que ya no sirven.</p>`
+  },
+  "tabla-polya": {
+    titulo: "Tabla de Pólya: «Para resolver un problema se necesita»",
+    html: `
+<p>Es la lista de preguntas que Pólya pone al principio del libro, en las pp. 17–20 (después de los prefacios y antes de la Introducción). El resto del libro la desarrolla. Imprimila y tenela a mano cada vez que resuelvas un problema.</p>
+<div class="btn-row" style="margin:0 0 1.2rem"><a class="btn primary" href="descargas/tabla-polya.pdf" target="_blank" rel="noopener">Ver PDF</a><a class="btn" href="descargas/tabla-polya.pdf" download="tabla-polya.pdf">Descargar PDF</a></div>
+<h4>I. Comprender el problema</h4>
+<ul>
+<li>¿Cuál es la incógnita? ¿Cuáles son los datos?</li>
+<li>¿Cuál es la condición? ¿Es la condición suficiente para determinar la incógnita? ¿Es insuficiente? ¿Redundante? ¿Contradictoria?</li>
+</ul>
+<h4>II. Concebir un plan</h4>
+<p>Determinar la relación entre los datos y la incógnita. De no encontrarse una relación inmediata, puede considerar problemas auxiliares. Obtener finalmente un <strong>plan</strong> de solución.</p>
+<ul>
+<li>¿Se ha encontrado con un problema semejante? ¿O ha visto el mismo problema planteado en forma ligeramente diferente?</li>
+<li>¿Conoce un problema relacionado con éste? ¿Conoce algún teorema que le pueda ser útil? Mire atentamente la incógnita y trate de recordar un problema que le sea familiar y que tenga la misma incógnita o una incógnita similar.</li>
+<li>He aquí un problema relacionado al suyo y que se ha resuelto ya. ¿Podría usted utilizarlo? ¿Podría utilizar su resultado? ¿Podría emplear su método? ¿Le haría a usted falta introducir algún elemento auxiliar a fin de poder utilizarlo?</li>
+<li>¿Podría enunciar el problema en otra forma? ¿Podría plantearlo en forma diferente nuevamente? Refiérase a las definiciones.</li>
+<li>Si no puede resolver el problema propuesto, trate de resolver primero algún problema similar. ¿Podría imaginarse un problema análogo un tanto más accesible? ¿Un problema más general? ¿Un problema más particular? ¿Un problema análogo? ¿Puede resolver una parte del problema? Considere sólo una parte de la condición; descarte la otra parte; ¿en qué medida la incógnita queda ahora determinada? ¿En qué forma puede variar? ¿Puede usted deducir algún elemento útil de los datos? ¿Puede pensar en algunos otros datos apropiados para determinar la incógnita? ¿Puede cambiar la incógnita? ¿Puede cambiar la incógnita o los datos, o ambos si es necesario, de tal forma que la nueva incógnita y los nuevos datos estén más cercanos entre sí?</li>
+<li>¿Ha empleado todos los datos? ¿Ha empleado toda la condición? ¿Ha considerado usted todas las nociones esenciales concernientes al problema?</li>
+</ul>
+<h4>III. Ejecución del plan</h4>
+<ul>
+<li>Al ejecutar su plan de la solución, compruebe cada uno de los pasos.</li>
+<li>¿Puede usted ver claramente que el paso es correcto? ¿Puede usted demostrarlo?</li>
+</ul>
+<h4>IV. Examinar la solución obtenida (visión retrospectiva)</h4>
+<ul>
+<li>¿Puede usted verificar el resultado? ¿Puede verificar el razonamiento?</li>
+<li>¿Puede obtener el resultado en forma diferente? ¿Puede verlo de golpe? ¿Puede usted emplear el resultado o el método en algún otro problema?</li>
+</ul>`
   }
 };
